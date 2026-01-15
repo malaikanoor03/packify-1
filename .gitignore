@@ -1,13 +1,1 @@
-# Node modules
 node_modules/
-
-# Next.js build output
-.next/
-out/
-
-# Logs
-*.log
-
-# Env files
-.env
-.env.local
